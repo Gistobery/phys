@@ -1,0 +1,29 @@
+{
+  "is-c3-addon": true,
+  "sdk-version": 2,
+  "type": "behavior",
+  "name": "Rapier 3D Physics",
+  "id": "mikal_cannon_3d_physics",
+  "version": "2.32.1",
+  "author": "Mikal",
+  "website": "https://www.construct.net",
+  "documentation": "https://www.construct.net",
+  "description": "Description",
+  "editor-scripts": [
+    "editor.js"
+  ],
+  "file-list": [
+    "c3runtime/actions.js",
+    "c3runtime/conditions.js",
+    "c3runtime/expressions.js",
+    "c3runtime/instance.js",
+    "c3runtime/behavior.js",
+    "c3runtime/type.js",
+    "lang/en-US.json",
+    "aces.json",
+    "addon.json",
+    "icon.svg",
+    "editor.js",
+    "c3runtime/rapierWorker.js"
+  ]
+}

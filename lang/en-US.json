@@ -1,0 +1,1249 @@
+{
+  "languageTag": "en-US",
+  "fileDescription": "Strings for mikal_cannon_3d_physics.",
+  "text": {
+    "behaviors": {
+      "mikal_cannon_3d_physics": {
+        "name": "Rapier 3D Physics",
+        "description": "Description",
+        "help-url": "https://www.construct.net",
+        "aceCategories": {
+          "general": "General",
+          "world": "World",
+          "body": "Body"
+        },
+        "properties": {
+          "enable": {
+            "name": "Enable",
+            "desc": "Enable physics"
+          },
+          "immovable": {
+            "name": "Immovable",
+            "desc": "Immovable body."
+          },
+          "shape": {
+            "name": "Shape",
+            "desc": "Body shape.",
+            "items": {
+              "auto": "Auto",
+              "modelMesh": "Model Mesh",
+              "box": "Box",
+              "sphere": "Sphere",
+              "cylinder": "Cylinder",
+              "capsule": "Capsule",
+              "convexHulls": "Convex Hulls"
+            }
+          },
+          "bodyType": {
+            "name": "Body type",
+            "desc": "Body type.",
+            "items": {
+              "dynamic": "Dynamic",
+              "fixed": "Fixed",
+              "kinematic-position": "Kinematic position",
+              "kinematic-velocity": "Kinematic velocity"
+            }
+          },
+          "colliderType": {
+            "name": "Collider type",
+            "desc": "Collider type.",
+            "items": {
+              "solid": "Solid",
+              "sensor": "Sensor"
+            }
+          },
+          "mass": {
+            "name": "Mass",
+            "desc": "Mass"
+          },
+          "size-override": {
+            "name": "Size override",
+            "desc": "Size override (not 3DShape"
+          },
+          "body-size-height": {
+            "name": "Height override",
+            "desc": "Body size height override (not for auto shape)"
+          },
+          "body-size-width": {
+            "name": "Width override",
+            "desc": "Body size width override (not for auto shape)"
+          },
+          "body-size-depth": {
+            "name": "Depth override",
+            "desc": "Body size depth override (not for auto shape)"
+          }
+        },
+        "actions": {
+          "SetWorldGravity": {
+            "list-name": "Set world gravity",
+            "display-text": "{my}: Set world gravity [i]{0},{1},{2}[/i]",
+            "description": "Set world gravity in x,y,z axis.",
+            "params": {
+              "gravityX": {
+                "name": "Gravity X",
+                "desc": "Gravity in X axis."
+              },
+              "gravityY": {
+                "name": "Gravity Y",
+                "desc": "Gravity in Y axis."
+              },
+              "gravityZ": {
+                "name": "Gravity Z",
+                "desc": "Gravity in Z axis."
+              }
+            }
+          },
+          "Raycast": {
+            "list-name": "Cast ray from to",
+            "display-text": "{my}: Cast ray , tag {0} from [i]{1},{2},{3}[/i] to [i]{4},{5},{6}[/i] {7}, {8}, {9} {10}",
+            "description": "Cast ray from x0,y0,z0 to x1,y1,z1.",
+            "params": {
+              "tag": {
+                "name": "Tag",
+                "desc": "Tag for request."
+              },
+              "fromX": {
+                "name": "From x",
+                "desc": "From x."
+              },
+              "fromY": {
+                "name": "From y",
+                "desc": "From y."
+              },
+              "fromZ": {
+                "name": "From z",
+                "desc": "From z."
+              },
+              "toX": {
+                "name": "To x",
+                "desc": "To x."
+              },
+              "toY": {
+                "name": "To y",
+                "desc": "To y."
+              },
+              "toZ": {
+                "name": "To z",
+                "desc": "To z."
+              },
+              "collisionFilterGroup": {
+                "name": "Collision filter groups",
+                "desc": "Collision filter group (groups are 0,1,2,4,8...)"
+              },
+              "collisionFilterMask": {
+                "name": "Unused",
+                "desc": "Unused"
+              },
+              "skipBackfaces": {
+                "name": "Skip backfaces",
+                "desc": "Skip backfaces."
+              },
+              "mode": {
+                "name": "Mode",
+                "desc": "Mode.",
+                "items": {
+                  "closest": "Closest",
+                  "any": "Any",
+                  "all": "All"
+                }
+              }
+            }
+          },
+          "CastShape": {
+            "list-name": "Cast Shape",
+            "display-text": "{my}: Cast shape, tag {0}, shape {1} (H:{2}, W:{3}, D:{4}) from [i]{5},{6},{7}[/i] to [i]{8},{9},{10}[/i], rotation [i]{11}°X, {12}°Y, {13}°Z[/i], max ToI {14}, hit margin {15}, filter groups {16}, exclude UID {17}, skip backfaces {18}",
+            "description": "Cast a shape from a point in a given direction.",
+            "params": {
+              "tag": {
+                "name": "Tag",
+                "desc": "Tag for request."
+              },
+              "shapeType": {
+                "name": "Shape Type",
+                "desc": "Type of the shape.",
+                "items": {
+                  "box": "Box",
+                  "sphere": "Sphere",
+                  "capsule": "Capsule"
+                }
+              },
+              "height": {
+                "name": "Height",
+                "desc": "Height of the shape."
+              },
+              "width": {
+                "name": "Width",
+                "desc": "Width of the shape."
+              },
+              "depth": {
+                "name": "Depth",
+                "desc": "Depth of the shape."
+              },
+              "rotX": {
+                "name": "Rotation X",
+                "desc": "Rotation around X axis (degrees)."
+              },
+              "rotY": {
+                "name": "Rotation Y",
+                "desc": "Rotation around Y axis (degrees)."
+              },
+              "rotZ": {
+                "name": "Rotation Z",
+                "desc": "Rotation around Z axis (degrees)."
+              },
+              "fromX": {
+                "name": "From X",
+                "desc": "From X."
+              },
+              "fromY": {
+                "name": "From Y",
+                "desc": "From Y."
+              },
+              "fromZ": {
+                "name": "From Z",
+                "desc": "From Z."
+              },
+              "toX": {
+                "name": "To X",
+                "desc": "To X."
+              },
+              "toY": {
+                "name": "To Y",
+                "desc": "To Y."
+              },
+              "toZ": {
+                "name": "To Z",
+                "desc": "To Z."
+              },
+              "maxToI": {
+                "name": "Cast distance multiplier",
+                "desc": "Modify the distance cast from the origin by multiplying it by this value."
+              },
+              "targetDistance": {
+                "name": "Hit Margin",
+                "desc": "Hit margin threshold."
+              },
+              "filterGroups": {
+                "name": "Filter Groups",
+                "desc": "Collision filter groups (groups are 0,1,2,4,8...)"
+              },
+              "excludeUID": {
+                "name": "Exclude Body UID",
+                "desc": "Exclude body UID such as the source."
+              },
+              "skipBackfaces": {
+                "name": "Skip Backfaces",
+                "desc": "Skip backfaces."
+              }
+            }
+          },
+          "SetImmovable": {
+            "list-name": "Set immovable",
+            "display-text": "Set {my} immovable {0}",
+            "description": "Set body immovable.",
+            "params": {
+              "immovable": {
+                "name": "Immovable",
+                "desc": "Immovable body."
+              }
+            }
+          },
+          "SetTimestep": {
+            "list-name": "Set timestep",
+            "display-text": "Set {my} timestep {0}, {1}",
+            "description": "Set timestep mode [and value].",
+            "params": {
+              "mode": {
+                "name": "Mode",
+                "desc": "Timestep Mode.",
+                "items": {
+                  "default": "Default (1/60) per C3 tick",
+                  "fixed": "Fixed value per C3 tick",
+                  "adaptive": "Adaptive per C3 tick using C3 dt"
+                }
+              },
+              "value": {
+                "name": "Fixed value",
+                "desc": "Fixed Value (seconds)."
+              }
+            }
+          },
+          "SetDefaultLinearDamping": {
+            "list-name": "Set default linear damping",
+            "display-text": "Set {my} default linear damping to {0}",
+            "description": "Set default linear damping",
+            "params": {
+              "defaultLinearDamping": {
+                "name": "Default linear damping",
+                "desc": "Default linear damping for new bodies."
+              }
+            }
+          },
+          "SetLinearDamping": {
+            "list-name": "Set linear damping",
+            "display-text": "Set {my} linear damping to {0}",
+            "description": "Set linear damping",
+            "params": {
+              "linearDamping": {
+                "name": "Linear damping",
+                "desc": "Linear damping for body."
+              }
+            }
+          },
+          "SetRestitution": {
+            "list-name": "Set restitution",
+            "display-text": "Set {my} restitution to {0}",
+            "description": "Set the restitution (bounciness) of a body.",
+            "params": {
+              "restitution": {
+                "name": "Restitution",
+                "desc": "Restitution (bounciness) for the body."
+              }
+            }
+          },
+          "SetFriction": {
+            "list-name": "Set friction",
+            "display-text": "Set {my} friction to {0}",
+            "description": "Set the friction of a body.",
+            "params": {
+              "friction": {
+                "name": "Friction",
+                "desc": "Friction for body."
+              }
+            }
+          },
+          "SetPositionOffset": {
+            "list-name": "Set position offset",
+            "display-text": "Set {my} position offset to {0},{1},{2}",
+            "description": "Set position offset of object from body",
+            "params": {
+              "x offset": {
+                "name": "x offset",
+                "desc": "x offset for body."
+              },
+              "y offset": {
+                "name": "y offset",
+                "desc": "y offset for body."
+              },
+              "z offset": {
+                "name": "z offset",
+                "desc": "z offset for body."
+              }
+            }
+          },
+          "SetAngularDamping": {
+            "list-name": "Set angular damping",
+            "display-text": "Set {my} angular damping to {0}",
+            "description": "Set angular damping",
+            "params": {
+              "angularDamping": {
+                "name": "Angular damping",
+                "desc": "Angular damping for body."
+              }
+            }
+          },
+          "SetVelocity": {
+            "list-name": "Set velocity",
+            "display-text": "Set {my} velocity {0}, {1} , {2}",
+            "description": "Set velocity to body.",
+            "params": {
+              "velocityX": {
+                "name": "Velocity x",
+                "desc": "Velocity vector x."
+              },
+              "velocityY": {
+                "name": "Velocity y",
+                "desc": "Velocity vector y."
+              },
+              "velocityZ": {
+                "name": "Velocity z",
+                "desc": "Velocity vector z."
+              }
+            }
+          },
+          "SetBodyType": {
+            "list-name": "Set body type",
+            "display-text": "Set {my} body type to {0}",
+            "description": "Switch body type at runtime (Dynamic, Fixed, Kinematic).",
+            "params": {
+              "bodyType": {
+                "name": "Body type",
+                "desc": "Body type to switch to.",
+                "items": {
+                  "dynamic": "Dynamic",
+                  "fixed": "Fixed",
+                  "kinematicPosition": "Kinematic Position",
+                  "kinematicVelocity": "Kinematic Velocity"
+                }
+              }
+            }
+          },
+          "SetNextKinematicTranslation": {
+            "list-name": "Set next kinematic translation",
+            "display-text": "Move {my} kinematic body to {0}, {1}, {2}",
+            "description": "Move a kinematic body to a position. Unlike Translate, this lets Rapier compute velocity for correct collision response with dynamic bodies.",
+            "params": {
+              "x": {
+                "name": "X",
+                "desc": "Target X position."
+              },
+              "y": {
+                "name": "Y",
+                "desc": "Target Y position."
+              },
+              "z": {
+                "name": "Z",
+                "desc": "Target Z position."
+              }
+            }
+          },
+          "SetNextKinematicRotation": {
+            "list-name": "Set next kinematic rotation",
+            "display-text": "Rotate {my} kinematic body to {0}°, {1}°, {2}°",
+            "description": "Rotate a kinematic body. Unlike Rotate, this lets Rapier compute angular velocity for correct collision response with dynamic bodies.",
+            "params": {
+              "x": {
+                "name": "X (degrees)",
+                "desc": "Target X rotation in degrees."
+              },
+              "y": {
+                "name": "Y (degrees)",
+                "desc": "Target Y rotation in degrees."
+              },
+              "z": {
+                "name": "Z (degrees)",
+                "desc": "Target Z rotation in degrees."
+              }
+            }
+          },
+          "SetAngularVelocity": {
+            "list-name": "Set angular velocity",
+            "display-text": "Set {my} angular velocity to {0}, {1}, {2} (rad/s)",
+            "description": "Set angular velocity of body (rad/s).",
+            "params": {
+              "x": {
+                "name": "Angular velocity x",
+                "desc": "Angular velocity x (rad/s)."
+              },
+              "y": {
+                "name": "Angular velocity y",
+                "desc": "Angular velocity y (rad/s)."
+              },
+              "z": {
+                "name": "Angular velocity z",
+                "desc": "Angular velocity z (rad/s)."
+              }
+            }
+          },
+          "EnablePhysics": {
+            "list-name": "Enable physics",
+            "display-text": "Enable {my} physics {0}",
+            "description": "Enable body physics.",
+            "params": {
+              "enable": {
+                "name": "Enable",
+                "desc": "Enable body."
+              }
+            }
+          },
+          "ApplyImpulse": {
+            "list-name": "Apply impulse",
+            "display-text": "Apply {my} impulse {0}, {1} , {2} to relative {3}, {4}, {5}",
+            "description": "Apply impulse to body at relative point.",
+            "params": {
+              "impulseX": {
+                "name": "Impulse x",
+                "desc": "Impuese vector x."
+              },
+              "impulseY": {
+                "name": "Impulse y",
+                "desc": "Impuese vector y."
+              },
+              "impulseZ": {
+                "name": "Impulse z",
+                "desc": "Impuese vector z."
+              },
+              "pointX": {
+                "name": "Relative x",
+                "desc": "Relative point x."
+              },
+              "pointY": {
+                "name": "Relative y",
+                "desc": "Relative point y."
+              },
+              "pointZ": {
+                "name": "Relative z",
+                "desc": "Relative point z."
+              }
+            }
+          },
+          "SetMass": {
+            "list-name": "Set mass",
+            "display-text": "Set {my} mass {0}",
+            "description": "Set mass of body.",
+            "params": {
+              "mass": {
+                "name": "Mass",
+                "desc": "Mass."
+              }
+            }
+          },
+          "SetCCD": {
+            "list-name": "Set CCD",
+            "display-text": "Set {my} CCD {0}",
+            "description": "Set Continuous Collision Detection (CCD) for body.",
+            "params": {
+              "enable": {
+                "name": "Enable CCD",
+                "desc": "Enable or disable continuous collision detection."
+              }
+            }
+          },
+          "SetEnabledRotations": {
+            "list-name": "Set enabled rotations",
+            "display-text": "Set {my} enabled rotations X:{0} Y:{1} Z:{2}",
+            "description": "Lock or unlock rotation axes. Set false to prevent rotation on that axis.",
+            "params": {
+              "enableX": {
+                "name": "Enable X rotation",
+                "desc": "Allow rotation around X axis."
+              },
+              "enableY": {
+                "name": "Enable Y rotation",
+                "desc": "Allow rotation around Y axis."
+              },
+              "enableZ": {
+                "name": "Enable Z rotation",
+                "desc": "Allow rotation around Z axis."
+              }
+            }
+          },
+          "SetEnabledTranslations": {
+            "list-name": "Set enabled translations",
+            "display-text": "Set {my} enabled translations X:{0} Y:{1} Z:{2}",
+            "description": "Lock or unlock translation axes. Set false to pin the body on that axis.",
+            "params": {
+              "enableX": {
+                "name": "Enable X translation",
+                "desc": "Allow movement along X axis."
+              },
+              "enableY": {
+                "name": "Enable Y translation",
+                "desc": "Allow movement along Y axis."
+              },
+              "enableZ": {
+                "name": "Enable Z translation",
+                "desc": "Allow movement along Z axis."
+              }
+            }
+          },
+          "SetGravityScale": {
+            "list-name": "Set gravity scale",
+            "display-text": "Set {my} gravity scale to {0}",
+            "description": "Set per-body gravity scale. 1.0 = normal, 0.0 = weightless, 2.0 = double gravity.",
+            "params": {
+              "scale": {
+                "name": "Gravity scale",
+                "desc": "Gravity multiplier. 1.0 = normal, 0.0 = weightless, -1.0 = inverted."
+              }
+            }
+          },
+          "ApplyAngularImpulse": {
+            "list-name": "Apply angular impulse",
+            "display-text": "Apply {my} angular impulse {0}, {1}, {2}",
+            "description": "Apply an instantaneous rotational impulse to a body (one-shot, unlike ApplyTorque which is per-step).",
+            "params": {
+              "x": {
+                "name": "X",
+                "desc": "Angular impulse X."
+              },
+              "y": {
+                "name": "Y",
+                "desc": "Angular impulse Y."
+              },
+              "z": {
+                "name": "Z",
+                "desc": "Angular impulse Z."
+              }
+            }
+          },
+          "WakeUp": {
+            "list-name": "Wake up",
+            "display-text": "Wake up {my}",
+            "description": "Force a sleeping body to wake up and resume physics simulation.",
+            "params": {}
+          },
+          "Sleep": {
+            "list-name": "Sleep",
+            "display-text": "Put {my} to sleep",
+            "description": "Force a body to sleep, pausing its physics simulation until woken.",
+            "params": {}
+          },
+          "SetCollisionFilterGroup": {
+            "list-name": "Set collision groups",
+            "display-text": "Set {my} collision groups {0}",
+            "description": "Set collision groups of body, power of 2, each bit is a group.",
+            "params": {
+              "group": {
+                "name": "Group",
+                "desc": "Group."
+              }
+            }
+          },
+          "SetCollisionGroups": {
+            "list-name": "Set collision group membership and filter",
+            "display-text": "Set {my} collision groups membership:{0}, filter:{1}",
+            "description": "Set collision groups membership and filter with hex strings.",
+            "params": {
+              "membership": {
+                "name": "Membership",
+                "desc": "Indicates what groups the collider is part of (one bit per group, hex string)"
+              },
+              "filter": {
+                "name": "Filter",
+                "desc": "Indicates what groups the collider can interact with (one bit per group, hex string)."
+              }
+            }
+          },
+          "SetCollisionFilterMask": {
+            "list-name": "Set collision filter mask",
+            "display-text": "Set {my} collision filter mask {0}",
+            "description": "Set collision filter mask of body.",
+            "params": {
+              "mask": {
+                "name": "Mask",
+                "desc": "Mask."
+              }
+            }
+          },
+          "ApplyForce": {
+            "list-name": "Apply force",
+            "display-text": "Apply {my} force {0}, {1} , {2} to relative {3}, {4}, {5}",
+            "description": "Apply force to body at relative point.",
+            "params": {
+              "forceX": {
+                "name": "Force x",
+                "desc": "Force vector x."
+              },
+              "forceY": {
+                "name": "Force y",
+                "desc": "Force vector y."
+              },
+              "forceZ": {
+                "name": "Force z",
+                "desc": "Force vector z."
+              },
+              "pointX": {
+                "name": "Relative x",
+                "desc": "Relative point x."
+              },
+              "pointY": {
+                "name": "Relative y",
+                "desc": "Relative point y."
+              },
+              "pointZ": {
+                "name": "Relative z",
+                "desc": "Relative point z."
+              }
+            }
+          },
+          "ApplyTorque": {
+            "list-name": "Apply torque",
+            "display-text": "Apply {my} torque {0}, {1} , {2}",
+            "description": "Apply torque to body.",
+            "params": {
+              "torqueX": {
+                "name": "Torque x",
+                "desc": "Torque vector x."
+              },
+              "torqueY": {
+                "name": "Torque y",
+                "desc": "Torque vector y."
+              },
+              "torqueZ": {
+                "name": "Torque z",
+                "desc": "Torque vector z."
+              }
+            }
+          },
+          "AttachSpring": {
+            "list-name": "Attach spring",
+            "display-text": "{my} Attach spring {0} to uid {1}, length {2}, stiffness {3}, damping {4}, {5}, {6}, {7}, {8}, {9}, {10}",
+            "description": "Attach spring from this body to another body.",
+            "params": {
+              "tag": {
+                "name": "Tag",
+                "desc": "Tag for spring."
+              },
+              "otherBodyUID": {
+                "name": "Other body uid",
+                "desc": "Other body uid."
+              },
+              "restLength": {
+                "name": "Rest length",
+                "desc": "Rest length."
+              },
+              "stiffness": {
+                "name": "Stiffness",
+                "desc": "Stiffness."
+              },
+              "damping": {
+                "name": "Damping",
+                "desc": "Damping."
+              },
+              "localAnchorX": {
+                "name": "Local anchor x",
+                "desc": "Local anchor x."
+              },
+              "localAnchorY": {
+                "name": "Local anchor y",
+                "desc": "Local anchor y."
+              },
+              "localAnchorZ": {
+                "name": "Local anchor z",
+                "desc": "Local anchor z."
+              },
+              "otherLocalAnchorX": {
+                "name": "Other local anchor x",
+                "desc": "Other body local anchor x."
+              },
+              "otherLocalAnchorY": {
+                "name": "Other local anchor y",
+                "desc": "Other body local anchor y."
+              },
+              "otherLocalAnchorZ": {
+                "name": "Other local anchor z",
+                "desc": "Other body local anchor z."
+              }
+            }
+          },
+          "EnableDebugRender": {
+            "list-name": "Enable debug render",
+            "display-text": "Enable {my} debug render {0} width {1}",
+            "description": "Enable debug render.",
+            "params": {
+              "enable": {
+                "name": "Enable",
+                "desc": "Enable debug render."
+              },
+              "width": {
+                "name": "Width",
+                "desc": "Width of debug render."
+              }
+            }
+          },
+          "UpdateBody": {
+            "list-name": "Update body",
+            "display-text": "Update {my} body from render",
+            "description": "Update body from render.",
+            "params": {}
+          },
+          "CreateCharacterController": {
+            "list-name": "Create character controller",
+            "display-text": "{my} create character controller {0}, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11} {12}",
+            "description": "Create character controller.",
+            "params": {
+              "tag": {
+                "name": "Tag",
+                "desc": "Tag for character controller."
+              },
+              "offset": {
+                "name": "Offset",
+                "desc": "Offset."
+              },
+              "upX": {
+                "name": "Up x",
+                "desc": "Up vector x."
+              },
+              "upY": {
+                "name": "Up y",
+                "desc": "Up vector y."
+              },
+              "upZ": {
+                "name": "Up z",
+                "desc": "Up vector z."
+              },
+              "maxSlopeClimbAngle": {
+                "name": "Max slope climb angle",
+                "desc": "Max slope climb angle (degrees)"
+              },
+              "minSlopeSlideAngle": {
+                "name": "Min slope slide angle",
+                "desc": "Min slope slide angle (degrees)"
+              },
+              "applyImpulsesToDynamicBodies": {
+                "name": "Apply impulses to dynamic bodies",
+                "desc": "Apply impulses to dynamic bodies."
+              },
+              "enableAutostep": {
+                "name": "Enable autostep",
+                "desc": "Enable autostep."
+              },
+              "autostepMinWidth": {
+                "name": "Autostep min width",
+                "desc": "Autostep min width."
+              },
+              "autostepMaxHeight": {
+                "name": "Autostep max height",
+                "desc": "Autostep max height."
+              },
+              "enableSnapToGround": {
+                "name": "Enable snap to ground",
+                "desc": "Enable snap to ground."
+              },
+              "snapToGroundMaxDistance": {
+                "name": "Snap to ground max distance",
+                "desc": "Snap to ground max distance."
+              }
+            }
+          },
+          "Translate": {
+            "list-name": "Translate",
+            "display-text": "{my} translate to {0}, {1}, {2}",
+            "description": "Translate body to x,y,z.",
+            "params": {
+              "x": {
+                "name": "X",
+                "desc": "X."
+              },
+              "y": {
+                "name": "Y",
+                "desc": "Y."
+              },
+              "z": {
+                "name": "Z",
+                "desc": "Z."
+              }
+            }
+          },
+          "Rotate": {
+            "list-name": "Rotate",
+            "display-text": "{my} rotate to {0}, {1}, {2}",
+            "description": "Rotate body to x,y,z.",
+            "params": {
+              "x": {
+                "name": "X",
+                "desc": "X angle (degrees)."
+              },
+              "y": {
+                "name": "Y",
+                "desc": "Y angle (degrees)."
+              },
+              "z": {
+                "name": "Z",
+                "desc": "Z angle (degrees)."
+              }
+            }
+          },
+          "TranslateCharacterController": {
+            "list-name": "Translate character controller",
+            "display-text": "{my} Translate character controller to {1}, {2}, {3}, tag {0}",
+            "description": "Translate character controller.",
+            "params": {
+              "tag": {
+                "name": "tag",
+                "desc": "Tag for character controller."
+              },
+              "x": {
+                "name": "X",
+                "desc": "X."
+              },
+              "y": {
+                "name": "Y",
+                "desc": "Y."
+              },
+              "z": {
+                "name": "Z",
+                "desc": "Z."
+              }
+            }
+          },
+          "SetWorldScale": {
+            "list-name": "Set world scale",
+            "display-text": "Set {my} world scale to {0}",
+            "description": "Set world scale.",
+            "params": {
+              "scale": {
+                "name": "Scale",
+                "desc": "Scale between render and physics world, typically 100"
+              }
+            }
+          },
+          "PausePhysics": {
+            "list-name": "Pause physics",
+            "display-text": "{my}: Pause physics",
+            "description": "Pause the physics simulation. Bodies keep their positions.",
+            "params": {}
+          },
+          "ResumePhysics": {
+            "list-name": "Resume physics",
+            "display-text": "{my}: Resume physics",
+            "description": "Resume the physics simulation.",
+            "params": {}
+          },
+          "AddSphericalJoint": {
+            "list-name": "Add spherical joint",
+            "display-text": "Add {my} spherical joint to uid {6} at {0}, {1}, {2} to {3}, {4}, {5}",
+            "description": "Add spherical joint between self and target.",
+            "params": {
+              "anchorX": {
+                "name": "Anchor x",
+                "desc": "Anchor x."
+              },
+              "anchorY": {
+                "name": "Anchor y",
+                "desc": "Anchor y."
+              },
+              "anchorZ": {
+                "name": "Anchor z",
+                "desc": "Anchor z."
+              },
+              "targetAnchorX": {
+                "name": "Target anchor x",
+                "desc": "Target anchor x."
+              },
+              "targetAnchorY": {
+                "name": "Target anchor y",
+                "desc": "Target anchor y."
+              },
+              "targetAnchorZ": {
+                "name": "Target anchor z",
+                "desc": "Target anchor z."
+              },
+              "targetUID": {
+                "name": "Target UID",
+                "desc": "Target body UID"
+              }
+            }
+          },
+          "AddRevoluteJoint": {
+            "list-name": "Add revolute joint",
+            "display-text": "Add {my} revolute joint to uid {6} at {0}, {1}, {2} to {3}, {4}, {5} with axis {7}, {8}, {9}",
+            "description": "Add revolute joint between self and target.",
+            "params": {
+              "anchorX": {
+                "name": "Anchor x",
+                "desc": "Anchor x."
+              },
+              "anchorY": {
+                "name": "Anchor y",
+                "desc": "Anchor y."
+              },
+              "anchorZ": {
+                "name": "Anchor z",
+                "desc": "Anchor z."
+              },
+              "targetAnchorX": {
+                "name": "Target anchor x",
+                "desc": "Target anchor x."
+              },
+              "targetAnchorY": {
+                "name": "Target anchor y",
+                "desc": "Target anchor y."
+              },
+              "targetAnchorZ": {
+                "name": "Target anchor z",
+                "desc": "Target anchor z."
+              },
+              "axisX": {
+                "name": "Axis x",
+                "desc": "Axis x."
+              },
+              "axisY": {
+                "name": "Axis y",
+                "desc": "Axis y."
+              },
+              "axisZ": {
+                "name": "Axis z",
+                "desc": "Axis z."
+              },
+              "targetUID": {
+                "name": "Target UID",
+                "desc": "Target body UID"
+              }
+            }
+          },
+          "SetRevoluteMotor": {
+            "list-name": "Set revolute motor",
+            "display-text": "{my}: Set revolute motor to uid {0} vel {1} force {2}",
+            "description": "Drive a revolute joint at a target angular velocity. Set max force to 0 to disable.",
+            "params": {
+              "targetUID": {
+                "name": "Target UID",
+                "desc": "Target body UID of the revolute joint."
+              },
+              "targetVelocity": {
+                "name": "Target velocity",
+                "desc": "Target angular velocity in rad/s. Positive = counter-clockwise."
+              },
+              "maxForce": {
+                "name": "Max force",
+                "desc": "Motor force coefficient (N·m). Set to 0 to disable the motor."
+              }
+            }
+          },
+          "SetRevoluteLimits": {
+            "list-name": "Set revolute limits",
+            "display-text": "{my}: Set revolute limits to uid {0} [{1}°, {2}°] {3}",
+            "description": "Set angular limits on a revolute joint.",
+            "params": {
+              "targetUID": {
+                "name": "Target UID",
+                "desc": "Target body UID of the revolute joint."
+              },
+              "minAngle": {
+                "name": "Min angle",
+                "desc": "Minimum rotation angle in degrees."
+              },
+              "maxAngle": {
+                "name": "Max angle",
+                "desc": "Maximum rotation angle in degrees."
+              },
+              "enabled": {
+                "name": "Enable",
+                "desc": "Enable or disable the angle limits.",
+                "items": {
+                  "yes": "Enable",
+                  "no": "Disable"
+                }
+              }
+            }
+          },
+          "SetSizeOverride": {
+            "list-name": "Set size override",
+            "display-text": "{my} enable {0} set size override to height {1}, width {2}, depth {3}",
+            "description": "Set size override for height, width, and depth.",
+            "params": {
+              "enable": {
+                "name": "Enable",
+                "desc": "Enable size override."
+              },
+              "height": {
+                "name": "Height",
+                "desc": "Override height."
+              },
+              "width": {
+                "name": "Width",
+                "desc": "Override width."
+              },
+              "depth": {
+                "name": "Depth",
+                "desc": "Override depth."
+              }
+            }
+          }
+        },
+        "conditions": {
+          "IsEnabled": {
+            "list-name": "Is enabled",
+            "display-text": "{my}: is enabled",
+            "description": "is physics enabled.",
+            "params": {}
+          },
+          "IsImmovable": {
+            "list-name": "Is immovable",
+            "display-text": "{my}: is immovable",
+            "description": "is immovable.",
+            "params": {}
+          },
+          "OnCollision": {
+            "list-name": "On collision",
+            "display-text": "{my}: On collision",
+            "description": "On body physics collision.",
+            "params": {}
+          },
+          "OnCharacterControllerCollision": {
+            "list-name": "On character controller collision",
+            "display-text": "{my}: On character controller collision",
+            "description": "On character controller collision.",
+            "params": {}
+          },
+          "OnAnyRaycastResult": {
+            "list-name": "On any raycast result",
+            "display-text": "{my}: On any raycast result",
+            "description": "On any raycast result.",
+            "params": {}
+          },
+          "OnRaycastResult": {
+            "list-name": "On raycast result",
+            "display-text": "{my}: On raycast result {0}",
+            "description": "On raycast result.",
+            "params": {
+              "tag": {
+                "name": "Tag",
+                "desc": "Tag for raycast."
+              }
+            }
+          },
+          "OnAnyCastShapeResult": {
+            "list-name": "On any cast shape result",
+            "display-text": "{my}: On any cast shape result",
+            "description": "Triggered on any cast shape result.",
+            "params": {}
+          },
+          "OnCastShapeResult": {
+            "list-name": "On cast shape result",
+            "display-text": "{my}: On cast shape result {0}",
+            "description": "Triggered on cast shape result with the specified tag.",
+            "params": {
+              "tag": {
+                "name": "Tag",
+                "desc": "Tag for cast shape."
+              }
+            }
+          },
+          "OnPhysicsReady": {
+            "list-name": "On physics ready",
+            "display-text": "{my}: On physics ready",
+            "description": "Triggered when physics is ready for this body.",
+            "params": {}
+          },
+          "OnPhysicsPaused": {
+            "list-name": "On physics paused",
+            "display-text": "{my}: On physics paused",
+            "description": "Triggered when physics simulation is paused.",
+            "params": {}
+          },
+          "IsPhysicsPaused": {
+            "list-name": "Is physics paused",
+            "display-text": "{my}: is physics paused",
+            "description": "True when the physics simulation is paused.",
+            "params": {}
+          }
+        },
+        "expressions": {
+          "RaycastResultAsJSON": {
+            "translated-name": "RaycastResultAsJSON",
+            "description": "Raycast result as JSON string.",
+            "params": {}
+          },
+          "CastShapeResultAsJSON": {
+            "translated-name": "CastShapeResultAsJSON",
+            "description": "Cast shape result as JSON string.",
+            "params": {}
+          },
+          "Enable": {
+            "translated-name": "Enable",
+            "description": "Physics enabled.",
+            "params": {}
+          },
+          "WorldGravityX": {
+            "translated-name": "WorldGravityX",
+            "description": "World gravity x vector.",
+            "params": {}
+          },
+          "WorldGravityY": {
+            "translated-name": "WorldGravityY",
+            "description": "World gravity y vector.",
+            "params": {}
+          },
+          "WorldGravityZ": {
+            "translated-name": "WorldGravityZ",
+            "description": "World gravity z vector.",
+            "params": {}
+          },
+          "CollisionData": {
+            "translated-name": "CollisionData",
+            "description": "Collision data as JSON string.",
+            "params": {}
+          },
+          "CollisionTargetUID": {
+            "translated-name": "CollisionTargetUID",
+            "description": "UID of the other body involved in the collision.",
+            "params": {}
+          },
+          "CollisionStarted": {
+            "translated-name": "CollisionStarted",
+            "description": "1 if collision started, 0 if collision ended.",
+            "params": {}
+          },
+          "CollisionNormalX": {
+            "translated-name": "CollisionNormalX",
+            "description": "X component of the outward contact normal (points away from the other body).",
+            "params": {}
+          },
+          "CollisionNormalY": {
+            "translated-name": "CollisionNormalY",
+            "description": "Y component of the outward contact normal (points away from the other body).",
+            "params": {}
+          },
+          "CollisionNormalZ": {
+            "translated-name": "CollisionNormalZ",
+            "description": "Z component of the outward contact normal (points away from the other body).",
+            "params": {}
+          },
+          "CollisionContactX": {
+            "translated-name": "CollisionContactX",
+            "description": "X position of the contact point in world units.",
+            "params": {}
+          },
+          "CollisionContactY": {
+            "translated-name": "CollisionContactY",
+            "description": "Y position of the contact point in world units.",
+            "params": {}
+          },
+          "CollisionContactZ": {
+            "translated-name": "CollisionContactZ",
+            "description": "Z position of the contact point in world units.",
+            "params": {}
+          },
+          "CollisionImpulse": {
+            "translated-name": "CollisionImpulse",
+            "description": "Normal impulse magnitude of the collision. Scales with mass and impact speed; useful for damage thresholds.",
+            "params": {}
+          },
+          "CharacterCollisionData": {
+            "translated-name": "CharacterCollisionData",
+            "description": "Character collision data as JSON string.",
+            "params": {}
+          },
+          "VelocityX": {
+            "translated-name": "VelocityX",
+            "description": "Velocity x vector.",
+            "params": {}
+          },
+          "VelocityY": {
+            "translated-name": "VelocityY",
+            "description": "Velocity y vector.",
+            "params": {}
+          },
+          "VelocityZ": {
+            "translated-name": "VelocityZ",
+            "description": "Velocity z vector.",
+            "params": {}
+          },
+          "AngularVelocityX": {
+            "translated-name": "AngularVelocityX",
+            "description": "Angular velocity x (rad/s).",
+            "params": {}
+          },
+          "AngularVelocityY": {
+            "translated-name": "AngularVelocityY",
+            "description": "Angular velocity y (rad/s).",
+            "params": {}
+          },
+          "AngularVelocityZ": {
+            "translated-name": "AngularVelocityZ",
+            "description": "Angular velocity z (rad/s).",
+            "params": {}
+          },
+          "IsSleeping": {
+            "translated-name": "IsSleeping",
+            "description": "1 if the body is currently sleeping (physics paused), 0 if awake.",
+            "params": {}
+          },
+          "BodyType": {
+            "translated-name": "BodyType",
+            "description": "Body type: 0=Dynamic, 1=Fixed, 2=KinematicPosition, 3=KinematicVelocity. -1 if not ready.",
+            "params": {}
+          },
+          "Mass": {
+            "translated-name": "Mass",
+            "description": "Total mass of the body.",
+            "params": {}
+          }
+        }
+      }
+    }
+  }
+}

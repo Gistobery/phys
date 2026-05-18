@@ -1,0 +1,1629 @@
+{
+  "general": {
+    "conditions": [
+      {
+        "id": "OnAnyRaycastResult",
+        "scriptName": "OnAnyRaycastResult",
+        "highlight": false,
+        "deprecated": false,
+        "isTrigger": true,
+        "isFakeTrigger": false,
+        "isStatic": false,
+        "isLooping": false,
+        "isInvertible": false,
+        "isCompatibleWithTriggers": false,
+        "params": []
+      },
+      {
+        "id": "OnRaycastResult",
+        "scriptName": "OnRaycastResult",
+        "highlight": false,
+        "deprecated": false,
+        "isTrigger": true,
+        "isFakeTrigger": false,
+        "isStatic": false,
+        "isLooping": false,
+        "isInvertible": false,
+        "isCompatibleWithTriggers": false,
+        "params": [
+          {
+            "id": "tag",
+            "type": "string",
+            "initialValue": ""
+          }
+        ]
+      },
+      {
+        "id": "OnAnyCastShapeResult",
+        "scriptName": "OnAnyCastShapeResult",
+        "highlight": false,
+        "deprecated": false,
+        "isTrigger": true,
+        "params": []
+      },
+      {
+        "id": "OnCastShapeResult",
+        "scriptName": "OnCastShapeResult",
+        "highlight": false,
+        "deprecated": false,
+        "isTrigger": true,
+        "params": [
+          {
+            "id": "tag",
+            "type": "string",
+            "initialValue": ""
+          }
+        ]
+      },
+      {
+        "id": "OnPhysicsReady",
+        "scriptName": "OnPhysicsReady",
+        "highlight": false,
+        "deprecated": false,
+        "isTrigger": true,
+        "params": []
+      }
+    ],
+    "actions": [
+      {
+        "id": "Raycast",
+        "scriptName": "Raycast",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": true,
+        "params": [
+          {
+            "id": "tag",
+            "type": "string",
+            "initialValue": ""
+          },
+          {
+            "id": "fromX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "fromY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "fromZ",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "toX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "toY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "toZ",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "collisionFilterGroup",
+            "type": "string",
+            "initialValue": "\"0xFFFF\""
+          },
+          {
+            "id": "collisionFilterMask",
+            "type": "string",
+            "initialValue": "\"\""
+          },
+          {
+            "id": "skipBackfaces",
+            "type": "boolean",
+            "initialValue": "true"
+          },
+          {
+            "id": "mode",
+            "type": "combo",
+            "initialValue": "closest",
+            "items": [
+              "closest",
+              "any",
+              "all"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "CastShape",
+        "scriptName": "CastShape",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": true,
+        "params": [
+          {
+            "id": "tag",
+            "type": "string",
+            "initialValue": ""
+          },
+          {
+            "id": "shapeType",
+            "type": "combo",
+            "initialValue": "box",
+            "items": [
+              "box",
+              "sphere",
+              "capsule"
+            ]
+          },
+          {
+            "id": "height",
+            "type": "number",
+            "initialValue": "1"
+          },
+          {
+            "id": "width",
+            "type": "number",
+            "initialValue": "1"
+          },
+          {
+            "id": "depth",
+            "type": "number",
+            "initialValue": "1"
+          },
+          {
+            "id": "rotX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "rotY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "rotZ",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "fromX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "fromY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "fromZ",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "toX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "toY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "toZ",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "maxToI",
+            "type": "number",
+            "initialValue": "1"
+          },
+          {
+            "id": "targetDistance",
+            "type": "number",
+            "initialValue": "1"
+          },
+          {
+            "id": "filterGroups",
+            "type": "string",
+            "initialValue": "\"0xFFFF\""
+          },
+          {
+            "id": "excludeUID",
+            "type": "number",
+            "initialValue": "-1"
+          },
+          {
+            "id": "skipBackfaces",
+            "type": "boolean",
+            "initialValue": "true"
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "RaycastResultAsJSON",
+        "scriptName": "RaycastResultAsJSON",
+        "expressionName": "RaycastResultAsJSON",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "string",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CastShapeResultAsJSON",
+        "scriptName": "CastShapeResultAsJSON",
+        "expressionName": "CastShapeResultAsJSON",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "string",
+        "isVariadicParameters": false,
+        "params": []
+      }
+    ]
+  },
+  "world": {
+    "conditions": [
+      {
+        "id": "OnPhysicsPaused",
+        "scriptName": "OnPhysicsPaused",
+        "highlight": true,
+        "deprecated": false,
+        "isTrigger": true,
+        "isFakeTrigger": false,
+        "isStatic": false,
+        "isLooping": false,
+        "isInvertible": false,
+        "isCompatibleWithTriggers": false,
+        "params": []
+      },
+      {
+        "id": "IsPhysicsPaused",
+        "scriptName": "IsPhysicsPaused",
+        "highlight": false,
+        "deprecated": false,
+        "isTrigger": false,
+        "isFakeTrigger": false,
+        "isStatic": false,
+        "isLooping": false,
+        "isInvertible": true,
+        "isCompatibleWithTriggers": true,
+        "params": []
+      }
+    ],
+    "actions": [
+      {
+        "id": "SetWorldGravity",
+        "scriptName": "SetWorldGravity",
+        "highlight": true,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "gravityX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "gravityY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "gravityZ",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "SetTimestep",
+        "scriptName": "SetTimestep",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "mode",
+            "type": "combo",
+            "initialValue": "default",
+            "items": [
+              "default",
+              "fixed",
+              "adaptive"
+            ]
+          },
+          {
+            "id": "value",
+            "type": "number",
+            "initialValue": "0.0166"
+          }
+        ]
+      },
+      {
+        "id": "SetDefaultLinearDamping",
+        "scriptName": "SetDefaultLinearDamping",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "defaultLinearDamping",
+            "type": "number",
+            "initialValue": "0.1"
+          }
+        ]
+      },
+      {
+        "id": "EnableDebugRender",
+        "scriptName": "EnableDebugRender",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "enable",
+            "type": "boolean",
+            "initialValue": "false"
+          },
+          {
+            "id": "width",
+            "type": "number",
+            "initialValue": "1"
+          }
+        ]
+      },
+      {
+        "id": "SetWorldScale",
+        "scriptName": "SetWorldScale",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "scale",
+            "type": "number",
+            "initialValue": "100"
+          }
+        ]
+      },
+      {
+        "id": "PausePhysics",
+        "scriptName": "PausePhysics",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": []
+      },
+      {
+        "id": "ResumePhysics",
+        "scriptName": "ResumePhysics",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": []
+      }
+    ],
+    "expressions": [
+      {
+        "id": "WorldGravityX",
+        "scriptName": "WorldGravityX",
+        "expressionName": "WorldGravityX",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "WorldGravityY",
+        "scriptName": "WorldGravityY",
+        "expressionName": "WorldGravityY",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "WorldGravityZ",
+        "scriptName": "WorldGravityZ",
+        "expressionName": "WorldGravityZ",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      }
+    ]
+  },
+  "body": {
+    "conditions": [
+      {
+        "id": "IsEnabled",
+        "scriptName": "IsEnabled",
+        "highlight": false,
+        "deprecated": false,
+        "isTrigger": false,
+        "isFakeTrigger": false,
+        "isStatic": false,
+        "isLooping": false,
+        "isInvertible": true,
+        "isCompatibleWithTriggers": true,
+        "params": []
+      },
+      {
+        "id": "IsImmovable",
+        "scriptName": "IsImmovable",
+        "highlight": false,
+        "deprecated": false,
+        "isTrigger": false,
+        "isFakeTrigger": false,
+        "isStatic": false,
+        "isLooping": false,
+        "isInvertible": true,
+        "isCompatibleWithTriggers": true,
+        "params": []
+      },
+      {
+        "id": "OnCollision",
+        "scriptName": "OnCollision",
+        "highlight": true,
+        "deprecated": false,
+        "isTrigger": true,
+        "isFakeTrigger": false,
+        "isStatic": false,
+        "isLooping": false,
+        "isInvertible": false,
+        "isCompatibleWithTriggers": false,
+        "params": []
+      },
+      {
+        "id": "OnCharacterControllerCollision",
+        "scriptName": "OnCharacterControllerCollision",
+        "highlight": false,
+        "deprecated": false,
+        "isTrigger": true,
+        "isFakeTrigger": false,
+        "isStatic": false,
+        "isLooping": false,
+        "isInvertible": false,
+        "isCompatibleWithTriggers": false,
+        "params": []
+      }
+    ],
+    "actions": [
+      {
+        "id": "SetImmovable",
+        "scriptName": "SetImmovable",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "immovable",
+            "type": "boolean",
+            "initialValue": "false"
+          }
+        ]
+      },
+      {
+        "id": "SetLinearDamping",
+        "scriptName": "SetLinearDamping",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "linearDamping",
+            "type": "number",
+            "initialValue": "0.1"
+          }
+        ]
+      },
+      {
+        "id": "SetRestitution",
+        "scriptName": "SetRestitution",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "restitution",
+            "type": "number",
+            "initialValue": "0.0"
+          }
+        ]
+      },
+      {
+        "id": "SetFriction",
+        "scriptName": "SetFriction",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "friction",
+            "type": "number",
+            "initialValue": "0.1"
+          }
+        ]
+      },
+      {
+        "id": "SetPositionOffset",
+        "scriptName": "SetPositionOffset",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "x offset",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "y offset",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "z offset",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "SetAngularDamping",
+        "scriptName": "SetAngularDamping",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "angularDamping",
+            "type": "number",
+            "initialValue": "0.1"
+          }
+        ]
+      },
+      {
+        "id": "SetVelocity",
+        "scriptName": "SetVelocity",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "velocityX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "velocityY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "velocityZ",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "SetBodyType",
+        "scriptName": "SetBodyType",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "bodyType",
+            "type": "combo",
+            "initialValue": "dynamic",
+            "items": [
+              "dynamic",
+              "fixed",
+              "kinematicPosition",
+              "kinematicVelocity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SetNextKinematicTranslation",
+        "scriptName": "SetNextKinematicTranslation",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "x",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "y",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "z",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "SetNextKinematicRotation",
+        "scriptName": "SetNextKinematicRotation",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "x",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "y",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "z",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "SetAngularVelocity",
+        "scriptName": "SetAngularVelocity",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "x",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "y",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "z",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "EnablePhysics",
+        "scriptName": "EnablePhysics",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "enable",
+            "type": "boolean",
+            "initialValue": "false"
+          }
+        ]
+      },
+      {
+        "id": "ApplyImpulse",
+        "scriptName": "ApplyImpulse",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "impulseX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "impulseY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "impulseZ",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "pointX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "pointY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "pointZ",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "SetMass",
+        "scriptName": "SetMass",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "mass",
+            "type": "number",
+            "initialValue": "1"
+          }
+        ]
+      },
+      {
+        "id": "SetCCD",
+        "scriptName": "SetCCD",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "enable",
+            "type": "boolean",
+            "initialValue": "true"
+          }
+        ]
+      },
+      {
+        "id": "SetEnabledRotations",
+        "scriptName": "SetEnabledRotations",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "enableX",
+            "type": "boolean",
+            "initialValue": "true"
+          },
+          {
+            "id": "enableY",
+            "type": "boolean",
+            "initialValue": "true"
+          },
+          {
+            "id": "enableZ",
+            "type": "boolean",
+            "initialValue": "true"
+          }
+        ]
+      },
+      {
+        "id": "SetEnabledTranslations",
+        "scriptName": "SetEnabledTranslations",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "enableX",
+            "type": "boolean",
+            "initialValue": "true"
+          },
+          {
+            "id": "enableY",
+            "type": "boolean",
+            "initialValue": "true"
+          },
+          {
+            "id": "enableZ",
+            "type": "boolean",
+            "initialValue": "true"
+          }
+        ]
+      },
+      {
+        "id": "SetGravityScale",
+        "scriptName": "SetGravityScale",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "scale",
+            "type": "number",
+            "initialValue": "1.0"
+          }
+        ]
+      },
+      {
+        "id": "ApplyAngularImpulse",
+        "scriptName": "ApplyAngularImpulse",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "x",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "y",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "z",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "WakeUp",
+        "scriptName": "WakeUp",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": []
+      },
+      {
+        "id": "Sleep",
+        "scriptName": "Sleep",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": []
+      },
+      {
+        "id": "SetCollisionFilterGroup",
+        "scriptName": "SetCollisionFilterGroup",
+        "highlight": false,
+        "deprecated": true,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "group",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "SetCollisionGroups",
+        "scriptName": "SetCollisionGroups",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "membership",
+            "type": "string",
+            "initialValue": "\"0xFFFF\""
+          },
+          {
+            "id": "filter",
+            "type": "string",
+            "initialValue": "\"0xFFFF\""
+          }
+        ]
+      },
+      {
+        "id": "SetCollisionFilterMask",
+        "scriptName": "SetCollisionFilterMask",
+        "highlight": false,
+        "deprecated": true,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "mask",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "ApplyForce",
+        "scriptName": "ApplyForce",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "forceX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "forceY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "forceZ",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "pointX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "pointY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "pointZ",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "ApplyTorque",
+        "scriptName": "ApplyTorque",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "torqueX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "torqueY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "torqueZ",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "AttachSpring",
+        "scriptName": "AttachSpring",
+        "highlight": false,
+        "deprecated": true,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "tag",
+            "type": "string",
+            "initialValue": "\"a\""
+          },
+          {
+            "id": "otherBodyUID",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "restLength",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "stiffness",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "damping",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "localAnchorX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "localAnchorY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "localAnchorZ",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "otherLocalAnchorX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "otherLocalAnchorY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "otherLocalAnchorZ",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "UpdateBody",
+        "scriptName": "UpdateBody",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": []
+      },
+      {
+        "id": "CreateCharacterController",
+        "scriptName": "CreateCharacterController",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "tag",
+            "type": "string",
+            "initialValue": ""
+          },
+          {
+            "id": "offset",
+            "type": "number",
+            "initialValue": "0.01"
+          },
+          {
+            "id": "upX",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "upY",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "upZ",
+            "type": "number",
+            "initialValue": "1"
+          },
+          {
+            "id": "maxSlopeClimbAngle",
+            "type": "number",
+            "initialValue": "60"
+          },
+          {
+            "id": "minSlopeSlideAngle",
+            "type": "number",
+            "initialValue": "60"
+          },
+          {
+            "id": "applyImpulsesToDynamicBodies",
+            "type": "boolean",
+            "initialValue": "false"
+          },
+          {
+            "id": "enableAutostep",
+            "type": "boolean",
+            "initialValue": "true"
+          },
+          {
+            "id": "autostepMinWidth",
+            "type": "number",
+            "initialValue": "20"
+          },
+          {
+            "id": "autostepMaxHeight",
+            "type": "number",
+            "initialValue": "20"
+          },
+          {
+            "id": "enableSnapToGround",
+            "type": "boolean",
+            "initialValue": "true"
+          },
+          {
+            "id": "snapToGroundMaxDistance",
+            "type": "number",
+            "initialValue": "1"
+          }
+        ]
+      },
+      {
+        "id": "Translate",
+        "scriptName": "Translate",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "x",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "y",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "z",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "Rotate",
+        "scriptName": "Rotate",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "x",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "y",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "z",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "TranslateCharacterController",
+        "scriptName": "TranslateCharacterController",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "tag",
+            "type": "string",
+            "initialValue": ""
+          },
+          {
+            "id": "x",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "y",
+            "type": "number",
+            "initialValue": "0"
+          },
+          {
+            "id": "z",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "AddSphericalJoint",
+        "scriptName": "AddSphericalJoint",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "anchorX",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "anchorY",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "anchorZ",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "targetAnchorX",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "targetAnchorY",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "targetAnchorZ",
+            "type": "number"
+          },
+          {
+            "id": "targetUID",
+            "type": "number",
+            "initialValue": "0"
+          }
+        ]
+      },
+      {
+        "id": "AddRevoluteJoint",
+        "scriptName": "AddRevoluteJoint",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "anchorX",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "anchorY",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "anchorZ",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "targetAnchorX",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "targetAnchorY",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "targetAnchorZ",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "axisX",
+            "type": "number",
+            "initialValue": 1
+          },
+          {
+            "id": "axisY",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "axisZ",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "targetUID",
+            "type": "number",
+            "initialValue": 0
+          }
+        ]
+      },
+      {
+        "id": "SetRevoluteMotor",
+        "scriptName": "SetRevoluteMotor",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "targetUID",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "targetVelocity",
+            "type": "number",
+            "initialValue": 1
+          },
+          {
+            "id": "maxForce",
+            "type": "number",
+            "initialValue": 100
+          }
+        ]
+      },
+      {
+        "id": "SetRevoluteLimits",
+        "scriptName": "SetRevoluteLimits",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "targetUID",
+            "type": "number",
+            "initialValue": 0
+          },
+          {
+            "id": "minAngle",
+            "type": "number",
+            "initialValue": -90
+          },
+          {
+            "id": "maxAngle",
+            "type": "number",
+            "initialValue": 90
+          },
+          {
+            "id": "enabled",
+            "type": "combo",
+            "initialValue": "yes",
+            "items": [
+              "yes",
+              "no"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "SetSizeOverride",
+        "scriptName": "SetSizeOverride",
+        "highlight": false,
+        "deprecated": false,
+        "isAsync": false,
+        "params": [
+          {
+            "id": "enable",
+            "type": "boolean",
+            "initialValue": "false"
+          },
+          {
+            "id": "height",
+            "type": "number",
+            "initialValue": 1
+          },
+          {
+            "id": "width",
+            "type": "number",
+            "initialValue": 1
+          },
+          {
+            "id": "depth",
+            "type": "number",
+            "initialValue": 1
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "id": "Enable",
+        "scriptName": "Enable",
+        "expressionName": "Enable",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CollisionData",
+        "scriptName": "CollisionData",
+        "expressionName": "CollisionData",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "string",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CollisionTargetUID",
+        "scriptName": "CollisionTargetUID",
+        "expressionName": "CollisionTargetUID",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CollisionStarted",
+        "scriptName": "CollisionStarted",
+        "expressionName": "CollisionStarted",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CollisionNormalX",
+        "scriptName": "CollisionNormalX",
+        "expressionName": "CollisionNormalX",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CollisionNormalY",
+        "scriptName": "CollisionNormalY",
+        "expressionName": "CollisionNormalY",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CollisionNormalZ",
+        "scriptName": "CollisionNormalZ",
+        "expressionName": "CollisionNormalZ",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CollisionContactX",
+        "scriptName": "CollisionContactX",
+        "expressionName": "CollisionContactX",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CollisionContactY",
+        "scriptName": "CollisionContactY",
+        "expressionName": "CollisionContactY",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CollisionContactZ",
+        "scriptName": "CollisionContactZ",
+        "expressionName": "CollisionContactZ",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CollisionImpulse",
+        "scriptName": "CollisionImpulse",
+        "expressionName": "CollisionImpulse",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "CharacterCollisionData",
+        "scriptName": "CharacterCollisionData",
+        "expressionName": "CharacterCollisionData",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "string",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "VelocityX",
+        "scriptName": "VelocityX",
+        "expressionName": "VelocityX",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "VelocityY",
+        "scriptName": "VelocityY",
+        "expressionName": "VelocityY",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "VelocityZ",
+        "scriptName": "VelocityZ",
+        "expressionName": "VelocityZ",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "AngularVelocityX",
+        "scriptName": "AngularVelocityX",
+        "expressionName": "AngularVelocityX",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "AngularVelocityY",
+        "scriptName": "AngularVelocityY",
+        "expressionName": "AngularVelocityY",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "AngularVelocityZ",
+        "scriptName": "AngularVelocityZ",
+        "expressionName": "AngularVelocityZ",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "IsSleeping",
+        "scriptName": "IsSleeping",
+        "expressionName": "IsSleeping",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "BodyType",
+        "scriptName": "BodyType",
+        "expressionName": "BodyType",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      },
+      {
+        "id": "Mass",
+        "scriptName": "Mass",
+        "expressionName": "Mass",
+        "highlight": false,
+        "deprecated": false,
+        "returnType": "number",
+        "isVariadicParameters": false,
+        "params": []
+      }
+    ]
+  }
+}
